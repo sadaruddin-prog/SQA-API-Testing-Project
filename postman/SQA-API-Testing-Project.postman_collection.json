@@ -1,0 +1,57 @@
+{
+  "info": {
+    "name": "SQA API Testing Project",
+    "description": "API testing using Postman: GET, POST, PUT and DELETE requests with response validation.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET - Get All Users",
+      "request": {
+        "method": "GET",
+        "url": "https://jsonplaceholder.typicode.com/users"
+      }
+    },
+    {
+      "name": "POST - Create New User",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Sadar Uddin\",\n  \"username\": \"sadar\",\n  \"email\": \"sadar@example.com\"\n}"
+        },
+        "url": "https://jsonplaceholder.typicode.com/users"
+      }
+    },
+    {
+      "name": "PUT - Update User",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Sadar Uddin Updated\",\n  \"username\": \"sadar_updated\",\n  \"email\": \"updated@example.com\"\n}"
+        },
+        "url": "https://jsonplaceholder.typicode.com/users/1"
+      }
+    },
+    {
+      "name": "DELETE - Delete User",
+      "request": {
+        "method": "DELETE",
+        "url": "https://jsonplaceholder.typicode.com/users/1"
+      }
+    }
+  ]
+}
